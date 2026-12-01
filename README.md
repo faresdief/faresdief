@@ -12,12 +12,12 @@ I build AI-assisted web apps and games, from the first idea to a live, tested de
 
 ## Featured project: Egypt Roads
 
-A free-roam 3D driving game set on real Cairo streets at night, built from OpenStreetMap data. Nothing to download: open the link and drive.
+A browser-based 3D driving game with Egypt-inspired cities (Cairo, Alexandria, Suez, Port Said), taxi jobs and touch controls. Nothing to download: open the link and drive.
 
-- Real road data from Zamalek and the 6th of October Bridge to downtown and the Pyramids road, plus a new Port Said district
+- Built with Three.js and plain JavaScript, installable as a PWA with offline support
 - Runs on low-end phones: automatic quality scaling based on measured frame rate
-- Installable PWA that works offline
 - Tested with a headless test suite and a bot that drives every street to catch places where the car gets stuck
+- Ships in small, tested versions, each checked at phone screen size
 
 [Play it](https://faresdief.github.io/egypt-roads/) | [Source](https://github.com/faresdief/egypt-roads)
 
@@ -27,7 +27,7 @@ A free-roam 3D driving game set on real Cairo streets at night, built from OpenS
 |---|---|---|
 | **Chess** | Offline-capable chess PWA with three computer difficulty levels | [Play](https://faresdief.github.io/Chess/) / [Code](https://github.com/faresdief/Chess) |
 | **SignGlove Translator** | Sign-language glove simulator: interactive 3D glove (Three.js), LCD output and Web Speech API voice | [Demo](https://faresdief.github.io/The-smart-glove/) / [Code](https://github.com/faresdief/The-smart-glove) |
-| **Top Down Shooter** | Canvas arena shooter in a single self-contained HTML file | [Play](https://faresdief.github.io/Shooter-2D/) / [Code](https://github.com/faresdief/Shooter-2D) |
+| **Top Down Shooter** | Browser-based canvas arena shooter with keyboard and touch controls | [Play](https://faresdief.github.io/Shooter-2D/) / [Code](https://github.com/faresdief/Shooter-2D) |
 | **Smart Calculator** | Arabic and English calculator with scientific mode, unit converter, date tools and history | [Code](https://github.com/faresdief/smart-calculator) |
 | **Dark Vault** | In-browser AES-256-GCM message encryption (Arabic UI), with no server involved | [Open](https://faresdief.github.io/dark-vault/) / [Code](https://github.com/faresdief/dark-vault) |
 | **VELA** | Full Arabic (RTL) watch store demo: favorites, cart, discount codes, shipping by governorate, WhatsApp ordering | [Code](https://github.com/faresdief/vela-watch-store) |
