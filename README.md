@@ -4,12 +4,6 @@
 
 I design and ship complete web apps and games using AI tools to write the code: I describe what I want, direct the AI, test the result and publish it. Everything below is public, runs in the browser, and has a live demo you can open.
 
-<p align="center">
-  <a href="https://faresdief.github.io/egypt-roads/"><img src="https://raw.githubusercontent.com/faresdief/faresdief/main/1-cloud-browser-20261201-190920.png" width="300" alt="Egypt Roads gameplay on a phone: a taxi driving through a night city with a minimap and job panel"></a>
-  <br>
-  <sub>Egypt Roads, running on a phone (live game, click to play)</sub>
-</p>
-
 ## Featured project: Egypt Roads
 
 A browser-based 3D driving game with Egypt-inspired cities (Cairo, Alexandria, Suez, Port Said), taxi jobs and touch controls. Nothing to download: open the link and drive.
